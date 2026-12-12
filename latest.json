@@ -1,11 +1,11 @@
 {
-    "version":  "0.6.0",
-    "notes":  "Sincronización con Google Calendar y actualizaciones desde el programa.",
-    "pub_date":  "2026-12-12T11:03:09Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEJ6TkpEUTVRdGVYUVhOWHI4cnRCNi9UaGlDSHVFODFSUnZqZVB0d3pxWTlmYW5TU240MnVMSHRPRXlUWld0a092SWJLSjNmKzdhMXdmVmQrSXVUdUNpMUx4QVdaQ2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDczMjg5CWZpbGU6TGF5Z29zIFRQVl8wLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjAKdEhBVVNuYk5Lemx5bWZuT25tbGFyM2Z5WHhEaHNlVytOZHA3ZnJiYkRmRmNrVVVMMUFyMlVOVzNPZ1dJTzVZaURiVitmN1pTaDdtcnUvRVcwbG1ORFE9PQo=",
-                                             "url":  "https://github.com/Javiloaisa/laygos-tpv/releases/download/v0.6.0/Laygos-TPV_0.6.0_x64-setup.exe"
-                                         }
-                  }
+  "version": "0.6.0",
+  "notes": "Sincronización con Google Calendar y actualizaciones desde el programa.",
+  "pub_date": "2026-12-12T11:03:09Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEJ6TkpEUTVRdGVYUVhOWHI4cnRCNi9UaGlDSHVFODFSUnZqZVB0d3pxWTlmYW5TU240MnVMSHRPRXlUWld0a092SWJLSjNmKzdhMXdmVmQrSXVUdUNpMUx4QVdaQ2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDczMjg5CWZpbGU6TGF5Z29zIFRQVl8wLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjAKdEhBVVNuYk5Lemx5bWZuT25tbGFyM2Z5WHhEaHNlVytOZHA3ZnJiYkRmRmNrVVVMMUFyMlVOVzNPZ1dJTzVZaURiVitmN1pTaDdtcnUvRVcwbG1ORFE9PQo=",
+      "url": "https://github.com/Javiloaisa/laygos-tpv/releases/download/v0.6.0/Laygos-TPV_0.6.0_x64-setup.exe"
+    }
+  }
 }
